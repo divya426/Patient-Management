@@ -1,0 +1,33 @@
+### GET request to example server
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "ethan ramirez",
+  "address": "1450 Birchwood Drive Miami FL",
+  "email": "ethan.ramirez@hotmail.com",
+  "dateOfBirth": "1987-04-09",
+  "registrationDate": "2025-09-25"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+###
